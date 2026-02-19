@@ -221,6 +221,10 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
+**Sabarisan**
+- GitHub: [@sabarisan28](https://github.com/sabarisan28)
+- -Email: sabarisan5070@gmail.com
+
 **Arshath**
 - GitHub: [@arshath-2004](https://github.com/arshath-2004)
 - Email: arshath696@gmail.com
@@ -233,8 +237,8 @@ This project is licensed under the MIT License.
 
 ## 📞 Support
 
-For support, email arshath696@gmail.com or create an issue in the repository.
+For support, email : sabarisan5070@gmail.com,arshath696@gmail.com or create an issue in the repository.
 
 ---
 
-**Made with ❤️ by Arshath**
+**Made with ❤️ by Sabarisan and Arshath**
